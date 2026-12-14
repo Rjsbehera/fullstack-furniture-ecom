@@ -14,6 +14,7 @@ let authController = {
             }
             return res.send(obj)
         }
+<<<<<<< HEAD
 
         try {
             const envLogin =
@@ -48,6 +49,24 @@ let authController = {
                 status: false,
                 msg: 'Unable to login. Please try again.'
             })
+=======
+        if (email == process.env.ADMIN_EMAIL && password == process.env.ADMIN_PASSWORD) {
+            // let insertData={email,password}
+            let userData = await adminAuthModel({ email, password }).save()
+
+            let obj = {
+                status: true,
+                msg: "Login Done",
+                data: userData
+            }
+            return res.send(obj)
+        } else {
+            let obj = {
+                status: false,
+                msg: 'Wrong Creadential'
+            }
+            return res.send(obj)
+>>>>>>> d424ac2d06387de96ec7dec6c24409d2e5eab7a4
         }
     },
     changePassword: async (req, res) => {

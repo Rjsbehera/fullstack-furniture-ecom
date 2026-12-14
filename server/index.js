@@ -21,10 +21,16 @@ app.use("/uploads/admin",express.static("uploads/admin"))
 app.use("/admin",adminRoutes)
 app.use("/web",webRoutes)
 
+<<<<<<< HEAD
   const dbName = process.env.DBNAME || 'furniture'
   mongoose.connect(`mongodb://127.0.0.1:27017/${dbName}`)
   .then(() => console.log(`Connected to MongoDB database: ${dbName}`))
   .catch((error) => console.error('MongoDB connection failed:', error.message));
+=======
+  // const dbName=process.env.DBNAME
+   mongoose.connect(`mongodb://127.0.0.1:27017/${process.env.DBNAME}`)
+  .then((res) => console.log('Connected!'));
+>>>>>>> d424ac2d06387de96ec7dec6c24409d2e5eab7a4
   app.listen("8000",()=>{
     console.log("Server Start")
 })
