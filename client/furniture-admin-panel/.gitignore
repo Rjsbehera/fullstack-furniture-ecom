@@ -1,4 +1,7 @@
+<<<<<<< HEAD
+=======
 
+>>>>>>> d424ac2d06387de96ec7dec6c24409d2e5eab7a4
 # Logs
 logs
 *.log
@@ -8,9 +11,15 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+<<<<<<< HEAD
 node_modules
 dist
 dist-ssr
+=======
+# node_modules
+# dist
+# dist-ssr
+>>>>>>> d424ac2d06387de96ec7dec6c24409d2e5eab7a4
 *.local
 
 # Editor directories and files
@@ -57,7 +66,11 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
+<<<<<<< HEAD
 # .env*
+=======
+.env*
+>>>>>>> d424ac2d06387de96ec7dec6c24409d2e5eab7a4
 
 # vercel
 .vercel

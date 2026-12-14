@@ -1,11 +1,11 @@
-# node_modules\
-# vendor\
-# .env
-# .env.local
-# \dist
-# \build
-# --pycache
-# .DS_Store
-# .idea\
-# .vscode\
-# uploads\
+node_modules\
+vendor\
+.env
+.env.local
+\dist
+\build
+--pycache
+.DS_Store
+.idea\
+.vscode\
+uploads\
