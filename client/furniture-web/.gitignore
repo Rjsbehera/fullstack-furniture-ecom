@@ -67,7 +67,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 <<<<<<< HEAD
-.env*
+# .env*
 =======
 .env*
 >>>>>>> d424ac2d06387de96ec7dec6c24409d2e5eab7a4
