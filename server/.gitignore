@@ -1,7 +1,7 @@
 node_modules
 vendor
-# .env
-# .env.local
+.env
+.env.local
 dist
 build
 --pycache
