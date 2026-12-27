@@ -8,6 +8,7 @@ checkout, order history, Razorpay payments, and customer account pages.
 
 - Next.js 16 App Router
 - React 19
+- Context API
 - Redux Toolkit and React Redux
 - Tailwind CSS 4
 - Axios
