@@ -6,9 +6,9 @@ I am a passionate MERN Stack Developer who enjoys building responsive, scalable,
 
 -  Currently improving my Full Stack Development skills.
 -  Building real-world projects using the MERN Stack.
--  Interested in Backend Development and REST API development.
+-  Interested in Frontend and Backend Development and REST API development.
 -  Goal: Become a professional Full Stack Developer.
--  Reach me at: [your-email@gmail.com]
+-  Reach me at: beherarajesh6601@gmail.com | LinkedIn:https://www.linkedin.com/in/rajesh-kumar-behera-317341433/
 
 ---
 
