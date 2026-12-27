@@ -102,7 +102,7 @@ npm run dev
 
 ## GitHub Statistics
 
-https://github.com/Rjsbehera
+https://github.com/Rjsbehera/fullstack-furniture-ecom
 
 
 ## Connect With Me
