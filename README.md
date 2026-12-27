@@ -1,7 +1,18 @@
-# Furniture E-Commerce
+ ## Hi I'm Rajesh Behera
 
-A full-stack furniture shopping application made up of a customer storefront,
-an administrator panel, and a REST API.
+ ## MERN Stack Developer | Full Stack Web Developer
+
+I am a passionate MERN Stack Developer who enjoys building responsive, scalable, and user-friendly web applications.
+
+-  Currently improving my Full Stack Development skills.
+-  Building real-world projects using the MERN Stack.
+-  Interested in Backend Development and REST API development.
+-  Goal: Become a professional Full Stack Developer.
+-  Reach me at: [your-email@gmail.com]
+
+---
+
+## Furniture E-Commerce
 
 ## Project folders
 
@@ -35,3 +46,70 @@ cd client/furniture-web
 npm install
 npm run dev
 ```
+
+##  Technical Skills
+
+**Frontend**
+- HTML5, CSS3, JavaScript (ES6+)
+- React.js, Next.js
+- Tailwind CSS, Bootstrap
+- Redux Toolkit, Context API
+
+**Backend**
+- Node.js
+- Express.js
+- RESTful APIs
+- JWT Authentication
+- bcrypt
+- cookies
+- localstarage
+
+**Database**
+- MongoDB
+
+**Tools**
+- Git & GitHub
+- Postman
+- VS Code
+
+---
+
+## My Projects
+
+### 1. E-commerce Application
+- Developed using React.js and Node.js.
+- Product listing, search, filtering and sorting.
+- Shopping cart using Redux Toolkit.
+- Backend APIs with MongoDB.
+
+### 2. Authentication System
+- User registration and login.
+- JWT-based authentication.
+- Password hashing using bcrypt.
+- Protected routes.
+
+### 3. Payment Gateway Integration
+- Razorpay payment integration.
+- Dynamic product payments.
+- Backend payment verification.
+
+### 4. Admin Dashboard
+- Secure admin login.
+- Protected dashboard routes.
+- Product and user management.
+
+---
+
+## GitHub Statistics
+
+https://github.com/Rjsbehera
+
+
+## Connect With Me
+
+- LinkedIn:https://www.linkedin.com/in/rajesh-kumar-behera-317341433/
+- Portfolio:
+- Email: beherarajesh6601@gmail.com
+
+
+ Thank you for visiting my profile!
